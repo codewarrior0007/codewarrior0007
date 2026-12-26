@@ -1,16 +1,17 @@
-## Hi there 👋
+## Hi, I'm CW7
 
-<!--
-**codewarrior0007/codewarrior0007** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I work in incident response. Here I publish hunting queries, small security tools and lab write-ups on AI agent security.
 
-Here are some ideas to get you started:
+### Start here
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+| If you want to... | Go to |
+|---|---|
+| Hunt in Microsoft Defender or Sentinel | [threat-hunting](https://github.com/codewarrior0007/threat-hunting) |
+| See how an escaped AI agent could be caught | [ai-agent-containment-lab](https://github.com/codewarrior0007/ai-agent-containment-lab) |
+| Respond to a leaked API key | [leaked-key-responder](https://github.com/codewarrior0007/leaked-key-responder) |
+| Scrub secrets from Azure templates | [arm-scrubber](https://github.com/codewarrior0007/arm-scrubber) |
+| Check servers for post-quantum TLS | [pq-tls-sweep](https://github.com/codewarrior0007/pq-tls-sweep) |
+
+### Tools I use
+
+KQL, Python, Terraform, Microsoft Sentinel, Microsoft Defender, Linux
