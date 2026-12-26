@@ -14,4 +14,4 @@ I work in incident response. Here I publish hunting queries, small security tool
 
 ### Tools I use
 
-KQL, Python, Terraform, Microsoft Sentinel, Microsoft Defender, Linux
+KQL, Python, Terraform, Microsoft Sentinel, Microsoft Defender, Linux, Shell, Bash, Powsershell
