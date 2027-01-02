@@ -7,6 +7,7 @@ I work in incident response. Here I publish hunting queries, small security tool
 | If you want to... | Go to |
 |---|---|
 | Hunt in Microsoft Defender or Sentinel | [threat-hunting](https://github.com/codewarrior0007/threat-hunting) |
+| Run KQL on logs in Grafana Loki | [kql-loki](https://github.com/codewarrior0007/kql-loki) |
 | See how an escaped AI agent could be caught | [ai-agent-containment-lab](https://github.com/codewarrior0007/ai-agent-containment-lab) |
 | Respond to a leaked API key | [leaked-key-responder](https://github.com/codewarrior0007/leaked-key-responder) |
 | Scrub secrets from Azure templates | [arm-scrubber](https://github.com/codewarrior0007/arm-scrubber) |
@@ -14,4 +15,4 @@ I work in incident response. Here I publish hunting queries, small security tool
 
 ### Tools I use
 
-KQL, Python, Terraform, Microsoft Sentinel, Microsoft Defender, Linux, Shell, Bash, Powsershell
+KQL, Python, Terraform, Microsoft Sentinel, Microsoft Defender, Grafana Loki, Linux, Bash, PowerShell
